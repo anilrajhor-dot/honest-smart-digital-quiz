@@ -104,7 +104,7 @@ function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(M
 function qtext(q){return S.lang==="hi"?q.hi:q.en}
 function setLang(l){S.lang=l;document.documentElement.lang=l==="hi"?"hi":"en";P.lang=l;save(P);render()}
 function langBar(){return '<div class="lang" role="group" aria-label="'+esc(t("lang"))+'"><button type="button" data-l="en" aria-pressed="'+(S.lang==="en")+'">English</button><button type="button" data-l="hi" aria-pressed="'+(S.lang==="hi")+'">\u0939\u093f\u0928\u094d\u0926\u0940</button></div>'}
-function headerHtml(){return '<header class="top"><h1>'+esc(t("title"))+'</h1><div class="tag">'+esc(t("tag"))+'</div><div class="book">'+esc(t("book"))+'</div><div class="book">'+esc(t("author"))+'</div></header>'}
+function headerHtml(){return '<header class="top"><h1>'+esc(t("title"))+'</h1><div class="tag">'+esc(t("tag"))+'</div><div class="book">'+esc(t("book"))+'</div><div class="book">'+esc(t("author"))+'</div><div class="book">Former General Manager, Central Bank of India</div></header>'}
 function footerHtml(){return '<footer>'+esc(FOOT)+'</footer>'}
 function shell(body){app.innerHTML=headerHtml()+'<main>'+body+'</main>'+footerHtml();
  var lb=app.querySelectorAll(".lang button");for(var i=0;i<lb.length;i++){lb[i].onclick=function(){setLang(this.getAttribute("data-l"))}}
