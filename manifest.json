@@ -1,0 +1,25 @@
+{
+  "name": "Honest Smart Digital Quiz",
+  "short_name": "HSD Quiz",
+  "description": "Free bilingual (English and Hindi) learning quiz on the book Honest. Smart. Digital. by Anil Sharma.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1e8",
+  "theme_color": "#12293f",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
