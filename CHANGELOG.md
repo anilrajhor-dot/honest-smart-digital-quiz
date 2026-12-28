@@ -1,5 +1,10 @@
 # Honest Smart Digital Quiz - Changelog
 
+## Version 2.3 (28 Dec 2026)
+- Matches book revision 1.1. HSD-164 (loan reserve) now follows the amended checklist on page 227: keep at least one instalment in reserve and aim for three. Options and explanations updated in English and Hindi; the answer is still C.
+- No other question changed, and no book page numbers moved.
+- Question bank CSV, Excel and PDF rebuilt. Service worker cache v9.
+
 ## Version 2.2 (28 Dec 2026)
 - 4 new questions so every chapter with teaching content is covered again: HSD-401 and HSD-402 (Chapter 58, disputes and recovery calls, pages 273-274) and HSD-403 and HSD-404 (Chapter 59, growing the right way and overtrading, pages 278 and 283).
 - The bank now has 404 questions, A/B/C/D = 101 each, Easy/Medium/Hard = 161/162/81. The home screen count updates by itself.
